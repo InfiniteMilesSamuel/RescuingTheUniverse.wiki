@@ -10,7 +10,7 @@ By redefining security based on cooperation to fulfill holistic needs and care s
 
 ## Vision
 
-Our HQ hub symbolizes unity through fractal physics, recurring the same pattern of tools, data, and findings holistically. It symbolizes collective effort to unify as one being where all are understood, seen, and configured at an infinitesimal level to have infinite-ish moments of necessary experiences eternally. If moments always divide, there's no solid moment because it can't stop dividing, meaning there's only an infinite present moment and infinite universe that's still. The HQ's design will perfectly replicate this uncertainty in its development process. By fractalizing the systems and structure like this replication, we will know if it's possible for something to always divide into more parts and still exist with solidity. It's an innovative thought experiment checking reality's time and structure with a flare of desire for the ultimate truth.
+Our Hub of Universal Wellbeing symbolizes unity through fractal physics, recurring the same pattern of tools, data, and findings holistically. It symbolizes collective effort to unify as one being where all are understood, seen, and configured at an infinitesimal level to have infinite-ish moments of necessary experiences eternally. If moments always divide, there's no solid moment because it can't stop dividing, meaning there's only an infinite present moment and infinite universe that's still. The Hubs design will perfectly replicate this uncertainty in its development process. By fractalizing the systems and structure like this replication, we will know if it's possible for something to always divide into more parts and still exist with solidity. It's an innovative thought experiment checking reality's time and structure with a flare of desire for the ultimate truth.
 
 ## Open Source Principles
 
@@ -28,14 +28,14 @@ Harmonizing with nature means less detention in the chaos of urban life, separat
 
 ## Global Impact
 
-Our HQ hub isn’t just a model; it's a living, breathing fractal of our ultimate mission—to unify and love the world more than we could ever imagine. It’s not just about collaboration to make it happen; the goal is to be one and the same as the universal infinite or exponential happiness and safety. Around the world, we shouldn’t allow secret intelligence agencies to dictate values and coerce entire worlds into infinite or exponential moments of pain, dissatisfaction, and unnecessary experiences. This doesn't value consent and is unfair to everyone striving to make universally beneficial changes. We are one organization, the World Visionaries for Universal Safety for Everyone and Everything Forever. It's not about sustainability and inclusivity to inspire; it's about maintaining unity in diversity and forcing minds to comply with consensual practices without gambling with everyone's wellbeing. That’s dangerous and unfair to everyone working for positive change.
+Our Hub of Universal Wellbeing isn’t just a model; it's a living, breathing fractal of our ultimate mission—to unify and love the world more than we could ever imagine. It’s not just about collaboration to make it happen; the goal is to be one and the same as the universal infinite or exponential happiness and safety. Around the world, we shouldn’t allow secret intelligence agencies to dictate values and coerce entire worlds into infinite or exponential moments of pain, dissatisfaction, and unnecessary experiences. This doesn't value consent and is unfair to everyone striving to make universally beneficial changes. We are one organization, the World Visionaries for Universal Safety for Everyone and Everything Forever. It's not about sustainability and inclusivity to inspire; it's about maintaining unity in diversity and forcing minds to comply with consensual practices without gambling with everyone's wellbeing. That’s dangerous and unfair to everyone working for positive change.
 
 ## Measurement of Success
 
 Metrics should be simple:
 
 
-Number of people participating in the HQ hub initiatives.
+Number of people participating in the hub initiatives.
 
 Amount of shared data and tools freely available and accessed.
 
