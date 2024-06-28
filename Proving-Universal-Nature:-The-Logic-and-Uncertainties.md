@@ -20,7 +20,7 @@ If the infinite present is true, it messes with our observations of time and cha
 
  If the universe is uniform, it means there's stillness, infinite peace, and a conscious understanding of no boundaries in that space or eternity. But uniformity is kinda opposite to interconnectedness. If it has boundaries separating it from other phenomena, it isn't truly uniform. Science fields call stuff omnipresent, but how can something be omnipresent just based on equations and theories? That's like saying change is constant everywhere based on what we see and experience, which doesn’t cut it for proof when there's contradicting logic, like an infinite present moment and an infinite universe. The universe is infinite because if there are any points or particles, they're touching potentially infinite particles around them, forming one larger particle. And that one would do the same, creating a larger and larger uniform structure that can't reconfigure itself because it's always still in the present moment.
 
-Advances in Technology
+## Advances in Technology
 
 So, separations and changes aren’t certain unless you have valid proof, yet there's no logical basis for uniformity if moments and the universe change. It wouldn't be uniform across time. Advances in tech will let us check if the universe is uniform without particles or separation, or if it's got potentially infinite divisions of particles and energy that connect and allow for organization and reconfiguration.
 
