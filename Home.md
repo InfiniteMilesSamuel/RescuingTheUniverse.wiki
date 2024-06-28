@@ -7,7 +7,7 @@ Yo, welcome to the forefront of humanity's ultimate journey—Rescuing The Unive
 
 ## The Core Vision: A Beacon of Hope
 
-Our HQ is like the ultimate symbol of unity and collaboration. It’s not just a cool building; it’s a living, breathing space of innovation, empathy, and progress. A sanctuary where minds meet to push boundaries, all while prioritizing health, happiness, and resilience.
+Our hub is like the ultimate symbol of unity and collaboration. It’s not just a cool building; it’s a living, breathing space of innovation, empathy, and progress. A sanctuary where minds meet to push boundaries, all while prioritizing health, happiness, and resilience.
 
 ## The Underlying Goals: Our Guiding Principles
 
