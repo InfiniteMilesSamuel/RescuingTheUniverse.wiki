@@ -17,7 +17,7 @@ Once we understand how these smallest components connect, we can influence safet
 
 ## Global Collaboration for a Shared Purpose
 
-Global collaboration is key to achieving these goals. By uniting under a shared purpose, we can focus on collective needs rather than personal wealth. Imagine an HQ equipped with the best technology available, dedicated to this mission. With contributions from thinkers, scientists, and innovators worldwide, we can pool resources and knowledge to accelerate our progress.
+Global collaboration is key to achieving these goals. By uniting under a shared purpose, we can focus on collective needs rather than personal wealth. Imagine an hub equipped with the best technology available, dedicated to this mission. With contributions from thinkers, scientists, and innovators worldwide, we can pool resources and knowledge to accelerate our progress.
 
 ## Fractal Evolution and Substrate Development
 
