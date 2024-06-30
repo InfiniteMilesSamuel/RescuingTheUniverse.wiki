@@ -1,8 +1,6 @@
 # Welcome to the RescuingTheUniverse wiki!
 
-##  Rescuing The Universe: Project Plan
-
-### Why We Exist: The Heart of Our Mission
+## Why We Exist: The Heart of Our Mission
 
 Yo, welcome to the forefront of humanity's ultimate journey—Rescuing The Universe. We’re not just about exploring; we’re here to uncover the deepest truths about existence by creating tech that can sense the universe's smallest components. Our goal? To prove the universe’s interconnected nature and stop infinite suffering.
 
