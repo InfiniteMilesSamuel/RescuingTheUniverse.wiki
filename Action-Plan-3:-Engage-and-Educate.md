@@ -20,7 +20,7 @@ Our outreach programs will leverage the top 10 most popular platforms in every c
 
 ## Metrics and Evaluation
 
-We’ll measure success by tracking the number of participants in our initiatives, the amount of shared data and tools, and the levels of reported wellbeing and satisfaction. We’ll also look at reductions in coercion, inequality, and discrimination, and the successful implementation of earth-saving technologies and sustainable practices. It’s about ensuring everyone is involved and engaged in rescuing the universe.
+We’ll measure success with the same metrics as the hub, for outreach, we'll do this by tracking the number of participants in our initiatives, the amount of shared data and tools, and the levels of reported wellbeing and satisfaction. We’ll also look at reductions in coercion, inequality, and discrimination, and the successful implementation of earth-saving technologies and sustainable practices. It’s about ensuring everyone is involved and engaged in rescuing the universe.
 
 ## Community Involvement
 
