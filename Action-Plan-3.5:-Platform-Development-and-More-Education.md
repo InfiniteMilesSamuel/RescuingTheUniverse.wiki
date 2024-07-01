@@ -6,15 +6,15 @@ Our primary purpose is to foster respect and fun while developing omnipresent to
 
 The platform must have:
 
-Emotionally Intelligent Risk Mitigation: Skills learning focused on empathy and understanding.
+**Emotionally Intelligent Risk Mitigation:** Skills learning focused on empathy and understanding.
 
-Philosophical and Strategy-Based Features: Tools to help us collaborate effectively and understand deep truths about compassion and support.
+**Philosophical and Strategy-Based Features:** Tools to help us collaborate effectively and understand deep truths about compassion and support.
 
-Cultural, Linguistic, and Technical Integration: Using Anki to dive into the necessary aspects for gaining cooperation from all.
+**Cultural, Linguistic, and Technical Integration:** Using Anki to dive into the necessary aspects for gaining cooperation from all.
 
-I Ching Integration: Reflecting our uncertainties and providing insights for change or stillness.
+**I Ching Integration:** Reflecting our uncertainties and providing insights for change or stillness.
 
-Chess Integration: Using inputs from Anki and I Ching, each chess square will represent a hexagram with secret knowledge to see how ideas connect with real-world action plans.
+**Chess Integration:** Using inputs from Anki and I Ching, each chess square will represent a hexagram with secret knowledge to see how ideas connect with real-world action plans.
 
 ## Accessibility and Inclusivity
 
