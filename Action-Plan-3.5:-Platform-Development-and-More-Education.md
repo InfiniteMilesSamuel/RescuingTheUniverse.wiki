@@ -2,7 +2,7 @@
 
 Our primary purpose is to foster respect and fun while developing omnipresent tools and data. We envision a platform where all data from the universe is present at every point of the universe. This platform will revolutionize the way we access and share information, making all platforms free and distributed without an opt-out option, ensuring informed decisions are made for universal wellbeing with full context of all contributors.
 
-##Essential Features
+## Essential Features
 
 The platform must have:
 
